@@ -1,0 +1,709 @@
+{
+  "generated": "2026-12-10",
+  "lastChecked": "2026-12-10",
+  "siteVersion": "2026.0325.1",
+  "sources": {
+    "santaclara-700a01": {
+      "title": "700-A01 Abdominal Emergencies",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a02": {
+      "title": "700-A02 Seizure",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a03": {
+      "title": "700-A03 Hypoglycemia",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a04": {
+      "title": "700-A04 Sepsis",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a05": {
+      "title": "700-A05 Bradycardia",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a06": {
+      "title": "700-A06 Burns",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a07": {
+      "title": "700-A07 Cardiac Arrest",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a08": {
+      "title": "700-A08 Chest Pain-Suspected Cardiac Ischemia",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a09": {
+      "title": "700-A09 Environmental Emergencies",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a10": {
+      "title": "700-A10 Shock",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a11": {
+      "title": "700-A11 Respiratory Distress",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a12": {
+      "title": "700-A12 Allergic Reaction / Anaphylaxis",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a13": {
+      "title": "700-A13 Stroke",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a14": {
+      "title": "700-A14 Tachycardia with Pulses",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a15": {
+      "title": "700-A15 Poisoning and Overdose",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a16": {
+      "title": "700-A16 Trauma Care",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a18": {
+      "title": "700-A18 Gynecological and Obstetrical Emergencies",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a19": {
+      "title": "700-A19 Crush Injury Syndrome",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700a20": {
+      "title": "700-A20 Behavioral Emergency - Combative",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p01": {
+      "title": "700-P01 Pediatric Abdominal Emergencies",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p02": {
+      "title": "700-P02 Pediatric Seizure",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p03": {
+      "title": "700-P03 Pediatric Hypoglycemia",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p05": {
+      "title": "700-P05 Pediatric Bradycardia",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p06": {
+      "title": "700-P06 Pediatric Burns",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p07": {
+      "title": "700-P07 Pediatric Cardiac Arrest",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p09": {
+      "title": "700-P09 Pediatric Environmental Emergencies",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p10": {
+      "title": "700-P10 Pediatric Shock",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p11": {
+      "title": "700-P11 Pediatric Respiratory Distress",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p12": {
+      "title": "700-P12 Pediatric Allergic Reaction / Anaphylaxis",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p14": {
+      "title": "700-P14 Pediatric Tachycardia with Pulses",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p15": {
+      "title": "700-P15 Pediatric Poisoning and Overdose",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p16": {
+      "title": "700-P16 Pediatric Trauma Care",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700p18": {
+      "title": "700-P18 Neonatal Resuscitation",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-p-pediatric-vital-signs": {
+      "title": "700-P Pediatric Vital Signs",
+      "effective": null,
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-p-apgar-chart": {
+      "title": "700-P APGAR Chart",
+      "effective": null,
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s01": {
+      "title": "700-S01 Continuous Cardiopulmonary Resuscitation",
+      "effective": "2022-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s02": {
+      "title": "700-S02 ALS to BLS Transition of Care",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s04": {
+      "title": "700-S04 Routine Medical Care Adult",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s05": {
+      "title": "700-S05 Routine Medical Care Pediatric",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s06": {
+      "title": "700-S06 Falls",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s07": {
+      "title": "700-S07 911 Patient to Hospital Emergency Department Waiting Room Transition of Care",
+      "effective": "2025-03-03",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s09": {
+      "title": "700-S09 Infectious Disease Control Measures",
+      "effective": "2014-10-08",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s10": {
+      "title": "700-S10 Rescuer Rehabilitation",
+      "effective": null,
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s11": {
+      "title": "700-S11 Ventricular Assist Devices",
+      "effective": "2020-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s12": {
+      "title": "700-S12 Medical Priority Dispatch System (MPDS) Protocol Approval",
+      "effective": "2024-11-22",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s13": {
+      "title": "700-S13 Use of Physical Restraints",
+      "effective": "2019-02-12",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s14": {
+      "title": "700-S14 Respiratory Viral Syndrome Transport Decision",
+      "effective": "2020-04-13",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s15": {
+      "title": "700-S15 Abuse / Assault / Domestic Violence / Human Trafficking",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s16": {
+      "title": "700-S16 911 EMS Nurse Navigation: Field Personnel Referral",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s17": {
+      "title": "700-S17 911 EMS Nurse Navigation: Emergency Medical Dispatch Center Referral",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700s17a": {
+      "title": "700-S17A 911 EMS Nurse Navigation: Emergency Medical Dispatch Referral MPDS Protocol Determinant Codes",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m01": {
+      "title": "700-M01 Airway Management",
+      "effective": "2025-03-03",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m02": {
+      "title": "700-M02 Pleural Decompression",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m05": {
+      "title": "700-M05 Stoma and Tracheostomy Care",
+      "effective": "2015-05-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m07": {
+      "title": "700-M07 Pre-Existing Vascular Access Devices",
+      "effective": null,
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m08": {
+      "title": "700-M08 Intraosseous Infusion",
+      "effective": "2024-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m09": {
+      "title": "700-M09 12-Lead Electrocardiogram",
+      "effective": "2024-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m10": {
+      "title": "700-M10 Transcutaneous Pacing",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m11": {
+      "title": "700-M11 Spinal Motion Restriction",
+      "effective": "2023-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m12": {
+      "title": "700-M12 Continuous Positive Airway Pressure",
+      "effective": "2021-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m13": {
+      "title": "700-M13 Automated CPR Devices",
+      "effective": "2019-08-08",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m15": {
+      "title": "700-M15 Nerve Agent Antidote Administration",
+      "effective": null,
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700m17": {
+      "title": "700-M17 Traumatic Hemorrhage Control",
+      "effective": "2026-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700x02": {
+      "title": "700-X02 Anaphylaxis (BLS Optional Scope)",
+      "effective": "2016-07-12",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700x03": {
+      "title": "700-X03 911 EMS Nurse Navigator Pilot Project: Emergency Medical Dispatch Center Referral",
+      "effective": "2024-11-22",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700x03a": {
+      "title": "700-X03A 911 EMS Nurse Navigator - Pilot Project: MPDS Protocol Determinant Codes",
+      "effective": "2024-11-22",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700x04": {
+      "title": "700-X04 911 EMS Nurse Navigator Pilot Project: Field Personnel Referral",
+      "effective": "2024-11-13",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-700x05": {
+      "title": "700-X05 Emergency Psychiatric Services (EPS) Triage",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-400": {
+      "title": "400 Hospital Designation Process",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-401": {
+      "title": "401 Pre-Hospital Receiving Center (PRC) Standards",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-402": {
+      "title": "402 Hospital Designation Fees",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-403": {
+      "title": "403 Hospital Emergency Services Reduction Impact Assessment",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-404": {
+      "title": "404 Hospital Bypass",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-405": {
+      "title": "405 Interfacility Transfer - Ground Ambulance",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-406": {
+      "title": "406 Interfacility Transfer - Air Ambulance",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-410": {
+      "title": "410 Pediatric Receiving Center Designation",
+      "effective": null,
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-411": {
+      "title": "411 EMS for Children Quality Improvement Committee Bylaws",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-420": {
+      "title": "420 Trauma Center Standards",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-421": {
+      "title": "421 Trauma Care System Quality Improvement Committee Bylaws",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-422": {
+      "title": "422 Interfacility Transfer \u2013 Ground Ambulance Trauma System Transfer Guidelines",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-430": {
+      "title": "430 STEMI Center Standards",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-431": {
+      "title": "431 Cardiac Care System Quality Improvement Committee Bylaws",
+      "effective": "2025-02-20",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-432": {
+      "title": "432 Interfacility Transfer \u2013 Ground Ambulance STEMI System Transfer Guidelines",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-440": {
+      "title": "440 Stroke Center Standards",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-441": {
+      "title": "441 Stroke Care System Quality Improvement Committee Bylaws",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-442": {
+      "title": "442 Interfacility Transfer \u2013 Ground Ambulance Stroke System Transfer Guidelines",
+      "effective": "2025-02-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-600": {
+      "title": "600 Field Pronouncement of Death",
+      "effective": "2024-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-601": {
+      "title": "601 Physician at Scene",
+      "effective": "2014-09-12",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-602": {
+      "title": "602 911 EMS Patient Destination",
+      "effective": "2025-04-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-602c": {
+      "title": "602C 911 EMS Patient Dispersion for APOD",
+      "effective": "2021-07-09",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-604": {
+      "title": "604 Do Not Resuscitate / Advanced Directives",
+      "effective": "2014-09-12",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-605": {
+      "title": "605 Prehospital Trauma Triage",
+      "effective": "2024-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-606": {
+      "title": "606 Prehospital Transition of Care",
+      "effective": "2021-12-15",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-607": {
+      "title": "607 Non-Emergency Ambulance Utilization in the 911 EMS System",
+      "effective": "2025-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-608": {
+      "title": "608 Standby Prehospital Resource",
+      "effective": "2017-10-03",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-609": {
+      "title": "609 EMS System Field Management",
+      "effective": "2007-01-22",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-610": {
+      "title": "610 Hazardous Material Incidents \u2013 EMS Response and Transport",
+      "effective": "2020-01-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-610a": {
+      "title": "610A Patient Decontamination Survey Sheet for Transport to Hospital",
+      "effective": null,
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-611": {
+      "title": "611 EMS Air Resource Utilization",
+      "effective": "2023-11-28",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-612": {
+      "title": "612 Prehospital Ambulance Task Force and Strike Teams",
+      "effective": "2017-10-03",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-614": {
+      "title": "614 Fire Department Emergency Ambulance Use In The County EOA",
+      "effective": "2025-04-16",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-615": {
+      "title": "615 Operational Area Medical-Health Mutual Aid",
+      "effective": "2020-06-03",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-616": {
+      "title": "616 Surgeon to Scene Request and Response",
+      "effective": "2019-06-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-617": {
+      "title": "617 EMS System Identification Badge",
+      "effective": "2017-02-17",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-618": {
+      "title": "618 EMS Life Safety Procedures",
+      "effective": null,
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-619": {
+      "title": "619 End of Life Option",
+      "effective": "2016-07-18",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-620a": {
+      "title": "620A Interfacility Transfer \u2013 Ground Ambulance: Permitted Ambulance Providers",
+      "effective": "2024-11-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-621": {
+      "title": "621 Behavioral Health Assistance Transport Team",
+      "effective": null,
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-622": {
+      "title": "622 Ambulance Patient Offload",
+      "effective": "2021-07-09",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-623": {
+      "title": "623 911 Emergency Ambulance Use",
+      "effective": "2020-06-03",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-623a": {
+      "title": "623A Medical Priority Dispatch System (MPDS) Protocol 36 - Ambulance Dispatch Criteria",
+      "effective": "2020-08-24",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-651": {
+      "title": "651 County EOA Emergency Ambulance Response Times",
+      "effective": "2018-02-21",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-652": {
+      "title": "652 Use of Quick Response Vehicles (QRVs) by County Emergency Ambulance Provider",
+      "effective": "2019-12-02",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-653": {
+      "title": "653 County EOA Emergency Ambulance Low Level Mitigation Plan",
+      "effective": "2020-10-05",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-654": {
+      "title": "654 County EOA Emergency Ambulance Response Time Reconciliation",
+      "effective": "2018-04-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-655": {
+      "title": "655 County EOA First Responder Agency Response Time Reconciliation",
+      "effective": "2018-07-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    },
+    "santaclara-656": {
+      "title": "656 County EOA Resupply of First Responder Agencies",
+      "effective": "2022-03-01",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
+    }
+  }
+}
