@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-10",
   "lastChecked": "2026-12-02",
   "siteVersion": "2026.1001.11",
   "sources": {
@@ -71,9 +71,9 @@
     },
     "p50001": {
       "title": "5000.1 SF Hospital Designations",
-      "effective": "2026-08-03",
-      "lastChecked": "2026-11-01",
-      "changedOn": "2026-12-02"
+      "effective": "2026-11-16",
+      "lastChecked": "2026-12-10",
+      "changedOn": null
     },
     "p50002": {
       "title": "5000.2 Alternate Destination Criteria",
@@ -211,6 +211,12 @@
       "title": "2.16 Hypotension/Shock",
       "effective": "2026-04-01",
       "lastChecked": "2026-12-02",
+      "changedOn": null
+    },
+    "memo624": {
+      "title": "Memo: Updated Pediatric Receiving Centers",
+      "effective": "2026-11-16",
+      "lastChecked": "2026-12-10",
       "changedOn": null
     }
   }
